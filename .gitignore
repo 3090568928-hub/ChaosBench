@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*$py.class
+state/
+*.tmp
+.privacy-denylist
+.DS_Store
+Thumbs.db

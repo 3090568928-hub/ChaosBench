@@ -1,0 +1,11 @@
+[project]
+name = "chaosbench"
+version = "1.0.0"
+description = "Pure Python 3.12 stdlib loopback HTTP P99 tail-latency benchmark & raw-socket malformed-packet chaos tester with configurable port safety fence"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+chaosbench = "chaos_bench:main"
